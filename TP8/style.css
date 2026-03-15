@@ -1,0 +1,143 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+header {
+  padding: 25px;
+  background-color: #333;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+   
+.logo {
+  font-size: 24px;
+  height: 32px;
+  text-transform: capitalize;
+  color: #ffcc00;
+}
+
+.menu {
+  display: flex;
+}
+
+main {
+  max-width: 400px;
+  margin: 0px auto;
+}
+
+.menu a {
+  padding: 0 20px;
+  text-decoration: none;
+  color: white;
+  text-transform: uppercase;
+  font-size: larger;
+}
+.grille, .commentaires {
+  width: 100%;
+  margin:0px auto ;
+  padding: 20px;
+  padding-bottom: 55px;
+  background-color: #efeeee;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+
+
+.produit{
+  margin: 15px 0px;
+  text-align: center;
+}
+
+
+.comment{
+  background-color: #f9F9F9;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  margin: 30px;
+}
+
+.comment h3 {
+  margin: 10px;
+  color: #333;
+}
+
+.comment p{
+  color: #555;
+  line-height: 1.5;
+  margin: 10px;
+  padding: 10px;
+}
+
+
+.menu a:hover{
+  color: #ffcc00;
+}
+
+
+footer {
+  width: 100%;
+  background-color: #f1f1f1;
+  text-align: center;
+  padding: 20px;
+  box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+}
+
+@media (min-width: 750px){
+  body{
+    display: flex;
+    flex-direction: row ;
+  }
+
+  main {
+    display: flex;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-top: 0 ;
+  }
+
+  footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+  }
+
+  .commentaires {
+    width: 250px;
+    position: fixed;
+    right: 0;
+    top: 0;
+    height: 100%;
+    margin: 0;
+  }
+
+  .menu {
+    flex-direction: column;
+    width: 200px;
+    background-color: #333;
+    position: fixed;
+    height: 100%;
+    top: 0;
+    left: 0;
+    padding-top: 80px;
+  }
+
+  .grille{
+    margin-right: 350px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .grille {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin-right: 300px
+  }
+}
+
+
+

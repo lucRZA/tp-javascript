@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="form.js" defer></script>
+    <link rel="stylesheet" href="utilisateurs.html">
+    <title>Formulaire Utilisateur</title>
+</head>
+<body>
+    <h1>Veuillez compléter ce formulaire s'il vous plait</h1>
+    <form id="myForm">
+        <label for="nom_utilisateur">Nom :</label>
+        <input type="text" id="nom_utilisateur" name="nom" autocomplete="name">
+        <span id="errorName" class="error"></span>
+
+        <label for="email_utilisateur">Email :</label>
+        <input type="text" id="email_utilisateur" name="email" autocomplete="email">
+        <span id="errorEmail" class="error"></span>
+
+        <label for="tel_utilisateur">Téléphone (facultatif) :</label>
+        <input type="text" id="tel_utilisateur" name="telephone" autocomplete="tel">
+        <span id="errorPhone" class="error"></span> <br>
+
+        <button type="submit">Envoyer</button>
+    </form>
+    <div id="messageBox"></div>
+    <button id="voirReponse">Consulter la liste des utilisateurs</button>
+</body>
+</html>

@@ -1,0 +1,85 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+h1{
+    text-align: center;
+    color: #2c3e50;
+}
+
+form{
+    width: 600px;
+    margin-top: 20px ;
+    margin: auto;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+label{
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: bold;
+    margin: 0px;
+    margin: 0px auto;
+}
+
+input{
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+button{
+    background-color: #2890b9;
+    text-decoration: #fff;
+    font-size: 16px;
+    margin-top: 10px;
+    padding: 10px 15px;
+    border-radius: 5px;
+    text-align: center;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover{
+    background-color: #3498db;
+}
+
+.error{
+    color: red;
+}
+
+#messageBox{
+    color: green;
+    font: bold;
+    margin-top:15px ;
+    display: none;
+}
+#supprimerUtilisateur {
+    background-color: #ff4d4d;
+}
+
+#supprimerUtilisateur:hover {
+    background-color: #e60000;
+}
+
+table {
+    width: 100%; border-collapse: collapse; margin-top: 20px;
+}
+
+th, td{
+    padding: 8px; text-align: left; border: 1px solid #ddd;
+}
+
+th{
+    background-color: #bababa;
+}

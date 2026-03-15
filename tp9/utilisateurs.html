@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <h1>Liste des utilisateurs</h1>
+    <button id="supprimerUtilisateur" onclick="deleteUser()">
+    Supprimer tous les utilisateurs</button>
+    <table>
+        <thead>
+            <tr>
+                <th>Nom</th>
+                <th>Email</th>
+                <th>Telephone</th>
+            </tr>
+        </thead>
+        <tbody id="tableau"></tbody>
+    </table>
+    <script>
+        //au chargement de la page, on execute la fonction recupUtilisateur
+        window.onload = recupUtilisateurs;
+
+        //on recupére les utilisateurs depuis le localstorage
+        function recupUtilisateurs(){
+            const database = JSON.parse(localStorage.getItem("database")) || [];
+            const tableBody = document.getElementById("tableau");
+            tableBody.innerHTML = "";
+
+            // remplir le tableau avec les utilisateurs
+            for (user of database){
+                const ligne = document.createElement("tr");
+                ligne.innerHTML =
+                `<td>${user.name}</td>
+                <td>${user.email}</td>
+                <td>${user.phone}</td>
+                `;
+            }
+            //on vide le local storage
+            function deleteUsers() {
+                localStorage.removeItem("database");
+                recupUtilisateurs();
+                alert("Tous les utilisateurs ont été supprimés.")
+            }
+        }
+    </script>
+</body>
+</html>

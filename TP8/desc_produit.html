@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Site de Vente</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="liste_produits.js"></script>
+    <script src="liste_commentaires.js"></script>
+    <script src="script.js"></script>
+</head>
+<body>
+    <div id="description"></div>
+    <script>  
+      const params = new URLSearchParams(window.location.search); // on récupère l'url de la page
+        const indice = parseInt(params.get('id'));
+        // Paramètre de l'url ?id=...
+    
+        // Vérification que l'indice est valide
+        if (indice >= 0 && indice < mes_produits.length && mes_produits[indice].online) {
+            const prod = mes_produits[indice]
+    
+            prodDiv = document.getElementById("description")
+    
+            prodNom = document.createElement("h2")
+            prodNom.innerText = `${prod.nom}`
+    
+            prodImg = document.createElement("img")
+            prodImg.setAttribute('src', `${prod.img}`)
+            prodImg.setAttribute('alt', `${prod.alt}`)
+    
+            prodPar = document.createElement("p")
+            prodPar.innerText = `${prod.desclongue}`
+    
+            prodDiv.appendChild(prodNom)
+            prodDiv.appendChild(prodImg)
+            prodDiv.appendChild(prodPar)
+    
+        } else {
+            document.getElementById("description").innerText = "Produit non trouvé.";
+        }
+        </script>
+
+</body>
+</html>
